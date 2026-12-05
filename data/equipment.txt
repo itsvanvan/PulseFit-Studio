@@ -1,0 +1,6 @@
+EquipmentID|EquipmentName|Location|Condition|Status
+E001|Treadmill|Cardio Area|Good|Available
+E002|Exercise Bike|Cardio Area|Good|Available
+E003|Yoga Mat|Studio A|Fair|Maintenance
+E004|Dumbbell Set|Strength Area|Good|Available
+E005|Resistance Bands|Studio B|Poor|Unavailable

@@ -1,0 +1,8 @@
+MemberID|Name|Phone|Email|MembershipType|Status
+M001|John Smith|0123456789|john@gmail.com|Monthly|Active
+M002|Sarah Lee|0123456788|sarah@gmail.com|Annual|Active
+M003|David Tan|0123456787|david@gmail.com|Monthly|Active
+M004|Anna Wong|0123456786|anna@gmail.com|Monthly|Inactive
+M005|Alice Tan|012345675|alice@gmail.com|Monthly|Active
+M006|Test User|123456799|testuser@gmail.com|Monthly|Active
+M007|Josep|678905433|josepii@gmail.co,|Yearly|Active

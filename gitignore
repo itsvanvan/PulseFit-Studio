@@ -1,0 +1,18 @@
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Editor settings
+.vscode/

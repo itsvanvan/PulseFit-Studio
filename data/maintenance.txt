@@ -1,0 +1,5 @@
+MaintenanceID|EquipmentID|Date|MaintenanceType|Description|Status
+MT001|E003|2026-09-03|Cleaning|Deep cleaning and sanitisation|Completed
+MT002|E003|2026-09-05|Repair|Replace damaged parts|In Progress
+MT003|E005|2026-09-04|Inspection|Equipment requires safety inspection|Pending
+MT004|E001|2026-09-27|Repair|Replaced treadmill belt|Completed

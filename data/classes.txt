@@ -1,0 +1,11 @@
+ClassID|ClassName|Instructor|Venue|Difficulty|Date|StartTime|EndTime|Capacity|Status
+C001|Mid-Yoga|Emily|Studio A|Intermediate|2026-09-30|10:00|11:00|5|Active
+C002|HIIT|Daniel|Studio B|Intermediate|2026-10-01|14:00|15:00|5|Active
+C003|Pilates|Sophia|Studio A|Beginner|2026-10-02|09:00|10:00|4|Active
+C004|Zumba|Olivia|Studio B|Beginner|2026-10-03|11:00|12:00|5|Active
+C005|Strength Training|Michael|Strength Area|Intermediate|2026-10-04|10:00|11:00|6|Cancelled
+C006|Test Yoga|Emily|Studio C|Beginner|2026-10-15|10:00|11:00|2|Active
+C007|Test Stretch|Test Instructor|Studio D|Beginner|2026-10-20|10:00|11:00|5|Active
+C008|Fitness|James|Broadway|Intermediate|2026-10-25|8:00|9:30|5|Cancelled
+C009|C009|Bob|Broadway|Beginner|2026-10-26|8:00|9:30|7|Active
+C010|Jumping|Suki|Highway|Easy|2026-11-20|07:00|09:30|3|Active

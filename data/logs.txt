@@ -1,0 +1,129 @@
+Date|ActionType|RecordID|UserID|Description
+2026-09-03|Class|C001|Admin|Class added
+2026-09-03|Class|C002|Admin|Class added
+2026-09-03|Class|C003|Admin|Class added
+2026-09-05|Booking|B001|M001|Booking created
+2026-09-05|Booking|B002|M002|Booking created
+2026-09-05|Booking|B003|M003|Booking created
+2026-09-05|Booking|B004|M001|Booking created
+2026-09-05|Booking|B005|M002|Booking created
+2026-09-05|Booking|B006|M003|Booking created
+2026-09-05|Booking|B007|M001|Booking created
+2026-09-05|Booking|B008|M002|Booking created
+2026-09-05|Booking|B009|M003|Booking created
+2026-09-05|Booking|B010|M001|Booking cancelled
+2026-09-05|Payment|P001|M001|Payment recorded
+2026-09-05|Payment|P002|M002|Payment recorded
+2026-09-05|Payment|P003|M003|Payment recorded
+2026-09-05|Payment|P004|M001|Payment recorded
+2026-09-05|Payment|P005|M002|Payment recorded
+2026-09-05|Payment|P006|M003|Payment recorded
+2026-09-05|Payment|P007|M001|Payment recorded
+2026-09-05|Payment|P008|M001|Payment recorded
+2026-09-03|Maintenance|MT001|E003|Maintenance record added
+2026-09-05|Maintenance|MT002|E003|Maintenance record updated
+2026-09-06|Class|C004|Admin|Class added
+2026-09-06|Class|C005|Admin|Class added
+2026-09-06|Class|C005|Admin|Class updated
+2026-09-06|Class|C005|Admin|Class removed
+2026-09-06|Class|C004|Admin|Class cancelled
+2026-09-06|Class|C004|Admin|Class restored
+2026-09-19|Member|M005|BookingOfficer|Member registered
+2026-09-19|Class|C006|Admin|Class added
+2026-09-19|Booking|B011|M001|Booking created
+2026-09-19|Booking|B012|M002|Booking created
+2026-09-19|Booking|B013|M003|Booking created
+2026-09-19|Booking|B011|M001|Booking cancelled
+2026-09-19|Booking|B013|M003|Waitlisted booking promoted to Confirmed
+2026-09-19|Booking|B012|M002|Booking cancelled
+2026-09-19|Booking|B014|M001|Booking created
+2026-09-19|Booking|B015|M002|Booking created
+2026-09-27|Class|C007|Admin|Class added
+2026-09-27|Member|M006|BookingOfficer|Member registered
+2026-09-27|Booking|B016|M001|Booking created
+2026-09-27|Booking|B017|M006|Booking created
+2026-09-27|Booking|B014|M001|Booking cancelled
+2026-09-27|Booking|B015|M002|Booking promoted from waitlist
+2026-09-27|Booking|B017|M006|Booking rescheduled to class C004
+2026-09-27|Booking|B018|M005|Booking created
+2026-09-27|Attendance|B017|M006|Attendance recorded as Present
+2026-09-27|Attendance|B001|M001|Attendance recorded as Present
+2026-09-27|Booking|B019|M005|Added to waitlist
+2026-09-27|Booking|B003|M003|Booking cancelled
+2026-09-27|Booking|B019|M005|Booking promoted from waitlist
+2026-09-27|Booking|B020|M003|Added to waitlist
+2026-09-27|Payment|P009|M001|Payment recorded
+2026-09-27|Payment|P010|M006|Payment recorded
+2026-09-27|Payment|P010|M006|Payment updated to Paid
+2026-09-27|Payment|P003|M003|Payment refunded
+2026-09-27|Equipment|E001|Maintenance Staff|Equipment status updated
+2026-09-27|Maintenance|MT004|E001|Maintenance record added
+2026-09-27|Maintenance|MT004|E001|Maintenance record updated
+2026-09-27|Login|admin|admin|User logged in
+2026-09-27|Login|admin|admin|User logged in
+2026-09-27|Login|admin|admin|User logged in
+2026-09-27|Login|admin|admin|User logged in
+2026-09-27|Login|admin|admin|User logged in
+2026-09-28|Login|admin|admin|User logged in
+2026-09-28|Login|admin|admin|User logged in
+2026-09-28|Login|admin|admin|User logged in
+2026-09-28|Login|admin|admin|User logged in
+2026-09-28|Login|officer1|officer1|User logged in
+2026-09-28|Login|member1|member1|User logged in
+2026-09-28|Login|accountant1|accountant1|User logged in
+2026-09-28|Login|maint1|maint1|User logged in
+2026-09-28|Login|admin|admin|User logged in
+2026-09-28|Login|admin|admin|User logged in
+2026-09-28|Login|admin|admin|User logged in
+2026-09-28|Login|officer1|officer1|User logged in
+2026-09-28|Login|accountant1|accountant1|User logged in
+2026-09-28|Login|maint1|maint1|User logged in
+2026-09-28|Login|admin|admin|User logged in
+2026-09-30|Login|admin|admin|User logged in
+2026-09-30|Login|admin|admin|User logged in
+2026-10-01|Login|officer1|officer1|User logged in
+2026-10-01|Attendance|B001|M001|Attendance recorded as Present
+2026-10-05|Login|admin|admin|User logged in
+2026-10-05|Login|admin|admin|User logged in
+2026-10-05|Login|officer1|officer1|User logged in
+2026-10-05|Login|member1|member1|User logged in
+2026-10-05|Login|accountant1|accountant1|User logged in
+2026-10-05|Payment|P011|M005|Payment recorded
+2026-10-05|Payment|P011|M005|Payment updated to Paid
+2026-10-05|Login|maint1|maint1|User logged in
+2026-10-05|Login|officer1|officer1|User logged in
+2026-10-06|Login|admin|admin|User logged in
+2026-10-06|Login|accountant1|accountant1|User logged in
+2026-10-06|Login|admin|admin|User logged in
+2026-10-06|Login|officer1|officer1|User logged in
+2026-10-06|Login|admin|admin|User logged in
+2026-10-06|Login|officer1|officer1|User logged in
+2026-10-06|Login|member1|member1|User logged in
+2026-10-06|Login|accountant1|accountant1|User logged in
+2026-10-06|Login|maint1|maint1|User logged in
+2026-10-06|Login|admin|admin|User logged in
+2026-10-06|Login|officer1|officer1|User logged in
+2026-10-06|Login|member1|member1|User logged in
+2026-10-06|Login|accountant1|accountant1|User logged in
+2026-10-06|Login|maint1|maint1|User logged in
+2026-10-08|Login|admin|admin|User logged in
+2026-10-09|Login|admin|admin|User logged in
+2026-10-09|Login|admin|admin|User logged in
+2026-10-09|Class|C008|Admin|Class added
+2026-10-09|Class|C001|Admin|Class updated
+2026-10-09|Class|C008|Admin|Class cancelled
+2026-10-09|Class|C008|Admin|Class restored
+2026-10-09|Login|officer1|officer1|User logged in
+2026-10-09|Booking|B021|M006|Booking created
+2026-10-09|Login|admin|admin|User logged in
+2026-10-09|Booking|B021|M006|Booking cancelled because class was cancelled
+2026-10-09|Class|C008|Admin|Class cancelled
+2026-10-09|Class|C009|Admin|Class added
+2026-10-11|Booking|B022|M006|Booking created
+2026-10-11|Booking|B013|M003|Booking cancelled
+2026-10-11|Booking|B018|M005|Booking promoted from waitlist
+2026-10-11|Class|C010|Admin|Class added
+2026-10-11|Attendance|B019|M005|Attendance recorded as Present
+2026-10-11|Booking|B016|M001|Booking cancelled
+2026-10-11|Payment|P009|M001|Payment refunded
+2026-10-11|Member|M007|BookingOfficer|Member registered

@@ -1,0 +1,6 @@
+Username|Password|Role|Status
+admin|Admin123|Administrator|Active
+officer1|Officer123|BookingOfficer|Active
+member1|Member123|Member|Active
+accountant1|Account123|Accountant|Active
+maint1|Maint123|Maintenance|Active
