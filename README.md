@@ -227,3 +227,9 @@ This project provides practical experience in:
 PulseFit Studio is an academic software development project focused on applying fundamental Python programming concepts to a fitness studio management scenario.
 
 The project is intended to demonstrate how a command-line application can organise studio operations through modular program design, input validation, and file-based record management.
+
+## 13. Contributors
+
+EI EI PHYO @itsvanvan
+LEE XIN YU @xinnyuu17
+DING KAI YAN @kyannnn07
